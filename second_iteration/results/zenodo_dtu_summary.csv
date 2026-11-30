@@ -1,0 +1,3 @@
+dataset,task,model,n_subjects,n_epochs,accuracy_mean,balanced_accuracy_mean,balanced_accuracy_std,macro_f1_mean
+zenodo_dtu,auditory_attention_left_right_2class,dummy,18,22696,0.4996516893068617,0.5,0.0,0.3331778788232093
+zenodo_dtu,auditory_attention_left_right_2class,knn,18,22696,0.5010664941699425,0.5010505566749116,0.01707807983858737,0.4810539101787281

@@ -1,0 +1,5 @@
+dataset,task,model,n_subjects,n_epochs,accuracy_mean,balanced_accuracy_mean,balanced_accuracy_std,macro_f1_mean
+zenodo_dtu,auditory_attention_left_right_2class,dummy,18,22696,0.4996516893068617,0.5,0.0,0.3331778788232093
+zenodo_dtu,auditory_attention_left_right_2class,knn,18,22696,0.5010664941699425,0.5010505566749116,0.01707807983858737,0.4810539101787281
+zenodo_kul,auditory_attention_attended_side_2class,dummy,15,27270,0.49724972497249725,0.5,0.0,0.33210874357090375
+zenodo_kul,auditory_attention_attended_side_2class,knn,15,27270,0.5581958195819582,0.5583050934980603,0.07651936111079298,0.5197417009442323

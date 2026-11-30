@@ -3,6 +3,7 @@ venv/
 env/
 
 first_iteration/data/
+second_iteration/data/
 
 .idea/
 .vscode/

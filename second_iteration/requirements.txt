@@ -1,0 +1,6 @@
+h5py
+numpy
+pandas
+scipy
+scikit-learn>=1.7
+threadpoolctl
