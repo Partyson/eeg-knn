@@ -1,8 +1,8 @@
-.venv/
+../.venv/
 venv/
 env/
 
-data/
+first_iteration/data/
 
 .idea/
 .vscode/
